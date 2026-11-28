@@ -1,0 +1,9 @@
+{
+  "name": "cis3339-homework1",
+  "version": "1.0.0",
+  "description": "Student Management System MEVN Migration",
+  "scripts": {
+    "build": "npm --prefix frontend install && npm --prefix frontend run build",
+    "start": "node backend/server.js"
+  }
+}
